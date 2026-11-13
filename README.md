@@ -1,124 +1,125 @@
 # Fonaments d'Enginyeria de Software amb Python
 
-Repositori de materials de l'assignatura **Fonaments d'Enginyeria de Software (FES)** de la Universitat Autònoma de Barcelona, curs acadèmic **2026–2027**.
+Materials docents de l'assignatura **Fonaments d'Enginyeria de Software (FES)** de la Universitat Autònoma de Barcelona (**UAB**), curs acadèmic **2026–2027** (Graus d'Enginyeria d'Electrònica de Telecomunicacions i de Sistemes de Telecomunicacions).
 
-El material està pensat per a l'alumnat del **Grau d'Enginyeria d'Electrònica de Telecomunicacions** i del **Grau d'Enginyeria de Sistemes de Telecomunicacions**. Mitjançant exemples i exercicis en Python, s'hi treballen els fonaments de la programació i la construcció progressiva de solucions de programari.
+---
 
-> Aquest repositori és un material docent en evolució. Els continguts disponibles i l'organització dels exercicis poden créixer o canviar durant el curs.
+## Estructura i convenció de fitxers
 
-## Com fer servir aquest repositori
+Els continguts s'organitzen en carpetes temàtiques numerades seguint una progressió lògica d'aprenentatge. Per a cada tema es troba:
 
-Els materials s'organitzen en carpetes numerades que indiquen un **ordre recomanat d'aprenentatge**. Dins de cada carpeta, els fitxers principals presenten exemples i conceptes; quan hi ha fitxers d'exercicis i solucions, segueixen aquests exemples.
+- `NN_tema.py`: Explicacions i exemples de codi executables.
+- `NN_tema.ipynb`: Versió interactiva en format Jupyter Notebook.
+- `NN_tema_exercicis.py`: Enunciats d'exercicis pràctics.
+- `NN_tema_solucions.py`: Propostes de resolució dels exercicis.
 
-Un cicle d'estudi recomanat:
-
-1. Llegeix i executa el fitxer principal del tema.
-2. Modifica els exemples: canvia les dades, prediu el resultat i comprova'l.
-3. Fes els exercicis sense consultar les solucions.
-4. Executa el teu codi amb diversos casos, inclosos els casos límit.
-5. Compara'l amb les solucions i assegura't d'entendre'n les diferències.
-
-Les solucions són una possible manera de resoldre cada exercici; no necessàriament l'única.
-
-## Requisits i execució
-
-Cal tenir Python instal·lat. Per comprovar-ho, obre un terminal:
-
-```powershell
-py --version
-```
-
-En alguns sistemes també es pot fer servir:
-
-```bash
-python --version
-```
-
-Executa les ordres des de la carpeta arrel del repositori. Per exemple, a Windows:
-
-```powershell
-py .\01_basic\01_print.py
-```
-
-O bé, si `python` és la comanda disponible:
-
-```bash
-python ./01_basic/01_print.py
-```
-
-Canvia el camí del fitxer per executar qualsevol altre exemple. Els fitxers que fan servir `input()` esperen que introdueixis dades al terminal. Els notebooks `.ipynb` es poden obrir amb Jupyter Notebook o amb VS Code i l'extensió de Jupyter.
-
-### Obrir els materials amb Jupyter Notebook
-
-Si Jupyter Notebook està en funcionament a `http://localhost:8888`, pots obrir el repositori al navegador i accedir directament a alguns materials:
-
-- [Obrir la carpeta del repositori a Jupyter](http://localhost:8888/tree/OneDrive/Escritorio/UAB/2026-2027/FES/fes-uab-2026)
-- [Obrir l'exemple `01_print.py`](http://localhost:8888/tree/OneDrive/Escritorio/UAB/2026-2027/FES/fes-uab-2026/01_basic/01_print.py)
-- [Obrir el notebook `01_print.ipynb`](http://localhost:8888/notebooks/OneDrive/Escritorio/UAB/2026-2027/FES/fes-uab-2026/01_basic/01_print.ipynb)
-
-Els enllaços són locals: només funcionen quan el servidor Jupyter està iniciat al port `8888` i pot accedir a aquesta ruta del repositori.
+---
 
 ## Ruta d'aprenentatge
 
-### 0. Primer contacte amb Python
+| Bloc | Carpeta / Fitxers | Continguts principals | Prioritat | Durada estimada |
+|---|---|---|---|---|
+| **00. Introducció** | [`00_exemple.py`](00_exemple.py)<br>[`00_explicacio_exemple.ipynb`](00_explicacio_exemple.ipynb) | Primer programa en Python i sortida per consola. | Essencial | 15 min de repàs |
+| **01. Conceptes bàsics** | [`01_basic/`](01_basic/) | Sortida (`print`), tipus de dades (`types`), conversions (`cast`), variables i entrada d'usuari (`input`). Inclou recopilatori d'exercicis bàsics. | Essencial | 2 h de repàs |
+| **02. Condicionals** | [`02_condicional_if/`](02_condicional_if/) | Estructures de control `if`, `elif`, `else` i operadors booleans (`and`, `or`, `not`). | Essencial | 1 h de repàs |
+| **03. Llistes** | [`03_llistes/`](03_llistes/) | Creació, indexació, slicing i mètodes de llista (`append`, `insert`, `remove`, `pop`, `sort`, etc.). | Essencial | 1 h de repàs |
+| **04. Bucles** | [`04_bucles/`](04_bucles/) | Bucles `while`, `for`, `break`, `continue` i generació de seqüències amb `range()`. | Essencial | 2 h de repàs |
+| **05. Funcions** | [`05_funcions/`](05_funcions/) | Definició de funcions (`def`), paràmetres, arguments i retorn de valors (`return`). | Essencial | 90 min de repàs |
+| **06. Diccionaris** | [`06_diccionaris/`](06_diccionaris/) | Estructures clau-valor (`dict`), accés, mètodes i iteració. | Essencial | 1 h de repàs |
+| **07. Tuples** | [`07_tuples/`](07_tuples/) | Seqüències immutables (`tuple`), accés, propietats i comparativa amb llistes. | Alta | 30 min de repàs |
+| **08. Mòduls** | [`08_moduls/`](08_moduls/) | `import`, `from`, `as`, biblioteca estàndard, mòduls propis i guarda `__main__`. | Essencial | 1 h de teoria |
+| **09. Excepcions** | [`09_excepcions/`](09_excepcions/) | `try`, `except`, `else`, `finally`, errors concrets, `raise` i validació. | Essencial | 1 h de teoria |
+| **10. Fitxers** | [`10_fitxers/`](10_fitxers/) | `pathlib`, `with`, `open`, TXT, CSV amb `csv` i JSON amb `json`. | Essencial | 2 h de teoria |
+| **11. Classes** | [`11_classes/`](11_classes/) | Classes, instàncies, `__init__`, `self`, atributs, mètodes i estat. | Essencial | 2 h de teoria |
+| **12. POO i disseny** | [`12_poo_disseny/`](12_poo_disseny/) | Responsabilitats, composició, relacions entre classes i UML introductori. | Essencial | 1 h de teoria |
+| **13. Proves i integració** | [`13_proves_integracio/`](13_proves_integracio/) | `assert`, `unittest`, casos límit, depuració i integració de components. | Alta | 1 h de teoria |
+| **14. SQLite** | [`14_sqlite/`](14_sqlite/) | Taules, CRUD, consultes parametritzades i persistència d'històrics. | Ampliació | 1 h de teoria + 1 h de pràctica addicionals |
+| **15. POO avançada** | [`15_poo_avancada/`](15_poo_avancada/) | Herència, `super()`, polimorfisme i encapsulació bàsica. | Ampliació | 1 h de teoria + 1 h de pràctica addicionals |
 
-Fitxers d'introducció a l'arrel:
+Les durades dels blocs 00–07 són estimacions orientatives de repàs dels prerequisits. Els blocs **08–13 són obligatoris** i ocupen les **8 hores de teoria i 6 hores de pràctiques** disponibles. Les pràctiques combinen diversos blocs segons el calendari. Els blocs **14–15 són opcionals**, amb temps addicional al tram de 14 hores. Cada subtema ofereix quatre exercicis, amb el quart classificat com a repte opcional.
 
-- [`exemple.py`](exemple.py): primer programa i sortida per pantalla.
-- [`explicacio_exemple.ipynb`](explicacio_exemple.ipynb): explicació interactiva de l'exemple.
+### Calendari recomanat del tram 08–13
 
-### 1. Conceptes bàsics
-
-Carpeta [`01_basic/`](01_basic/). Presenta els elements necessaris per escriure i executar programes petits:
-
-| Ordre | Fitxer principal | Contingut |
+| Data de 2026 | Teoria, 1 h | Pràctica, 1 h |
 |---|---|---|
-| 1 | [`01_print.py`](01_basic/01_print.py) | Mostrar informació amb `print()` i treballar amb cadenes de text. |
-| 2 | [`02_types.py`](01_basic/02_types.py) | Tipus de dades bàsics. |
-| 3 | [`03_cast.py`](01_basic/03_cast.py) | Conversió entre tipus de dades. |
-| 4 | [`04_variables.py`](01_basic/04_variables.py) | Variables, assignació, f-strings i convencions de noms. |
-| 5 | [`05_input.py`](01_basic/05_input.py) | Entrada de dades amb `input()` i conversió de valors. |
+| 12 de novembre | 08 · Mòduls | — |
+| 13 de novembre | 09 · Excepcions | Mòduls i validació de lectures |
+| 19 de novembre | 10 · TXT, rutes i recursos | — |
+| 20 de novembre | 10 · CSV i JSON | Persistència de mesures |
+| 27 de novembre | 11 · Constructors, atributs i mètodes | Construcció i estat de sensors |
+| 4 de desembre | 11 · Instàncies, consultes i validació | Estat independent i casos límit |
+| 11 de desembre | 12 · Composició i UML | Sistema de monitoratge |
+| 18 de desembre | 13 · Proves, depuració i integració | Verificació del sistema complet |
 
-Per practicar, hi ha exercicis i solucions específics per tema, com ara [`01_print_exercicis.py`](01_basic/01_print_exercicis.py) i [`01_print_solucions.py`](01_basic/01_print_solucions.py). També hi ha els fitxers agregats [`exercicis-basics.py`](01_basic/exercicis-basics.py) i [`solucions-basics.py`](01_basic/solucions-basics.py).
+El detall de les 14 sessions, els exercicis suggerits i els criteris de tancament es troba a [PLANIFICACIO_DOCENT.md](PLANIFICACIO_DOCENT.md).
 
-### 2. Control del flux i estructures de dades
+---
 
-Carpeta [`02_control_flux/`](02_control_flux/). Practica la presa de decisions i les primeres estructures de dades:
+## Execució del codi
 
-| Ordre | Fitxer principal | Contingut |
-|---|---|---|
-| 1 | [`01_if.py`](02_control_flux/01_if.py) | Condicionals `if`, `elif` i `else`, operadors lògics i expressions condicionals. |
-| 2 | [`02_booleans.py`](02_control_flux/02_booleans.py) | Valors booleans, comparacions i operadors `and`, `or` i `not`. |
-| 3 | [`03_list.py`](02_control_flux/03_list.py) | Creació de llistes, índexs, slicing i modificació d'elements. |
-| 4 | [`04_list_methods.py`](02_control_flux/04_list_methods.py) | Mètodes de llista per afegir, eliminar, ordenar i consultar elements. |
+### Scripts de Python (`.py`)
 
-Els exercicis i les solucions estan separats en fitxers com [`01_if_exercicis.py`](02_control_flux/01_if_exercicis.py), [`01_if_solucions.py`](02_control_flux/01_if_solucions.py), [`02_booleans_exercicis.py`](02_control_flux/02_booleans_exercicis.py), [`02_booleans_solucions.py`](02_control_flux/02_booleans_solucions.py), [`03_list_exercicis.py`](02_control_flux/03_list_exercicis.py), [`03_list_solucions.py`](02_control_flux/03_list_solucions.py), [`04_list_methods_exercicis.py`](02_control_flux/04_list_methods_exercicis.py) i [`04_list_methods_solucions.py`](02_control_flux/04_list_methods_solucions.py).
+Executa qualsevol fitxer des de l'arrel del repositori:
 
-### 3. Bucles i altres estructures
+```bash
+# Windows
+py ./01_basic/01_print.py
 
-Carpeta [`03_bucles/`](03_bucles/). Aplega materials de bucles i altres estructures que permeten organitzar programes:
+# Linux / macOS
+python3 ./01_basic/01_print.py
+```
 
-| Ordre | Fitxer principal | Notebook | Exercicis | Solucions | Contingut |
-|---|---|---|---|---|---|
-| 1 | [`01_loop_while.py`](03_bucles/01_loop_while.py) | [`01_loop_while.ipynb`](03_bucles/01_loop_while.ipynb) | [`01_loop_while_exercicis.py`](03_bucles/01_loop_while_exercicis.py) | [`01_loop_while_solucions.py`](03_bucles/01_loop_while_solucions.py) | Bucle while, comptadors, reak, continue, else i validació repetida. |
-| 2 | [`02_loop_for.py`](03_bucles/02_loop_for.py) | [`02_loop_for.ipynb`](03_bucles/02_loop_for.ipynb) | [`02_loop_for_exercicis.py`](03_bucles/02_loop_for_exercicis.py) | [`02_loop_for_solucions.py`](03_bucles/02_loop_for_solucions.py) | Iteració amb or, enumerate(), bucles imbricats i comprensions de llista. |
-| 3 | [`03_range.py`](03_bucles/03_range.py) | [`03_range.ipynb`](03_bucles/03_range.ipynb) | [`03_range_exercicis.py`](03_bucles/03_range_exercicis.py) | [`03_range_solucions.py`](03_bucles/03_range_solucions.py) | Ús de ange() i bucles amb rangs. |
-| 4 | [`04_functions.py`](03_bucles/04_functions.py) | [`04_functions.ipynb`](03_bucles/04_functions.ipynb) | [`04_functions_exercicis.py`](03_bucles/04_functions_exercicis.py) | [`04_functions_solucions.py`](03_bucles/04_functions_solucions.py) | Definició de funcions, paràmetres, arguments i valors de retorn. |
-| 5 | [`05_dictionaries.py`](03_bucles/05_dictionaries.py) | [`05_dictionaries.ipynb`](03_bucles/05_dictionaries.ipynb) | [`05_dictionaries_exercicis.py`](03_bucles/05_dictionaries_exercicis.py) | [`05_dictionaries_solucions.py`](03_bucles/05_dictionaries_solucions.py) | Diccionaris i operacions amb parelles clau-valor. |
-| 6 | [`06_tuplas.py`](03_bucles/06_tuplas.py) | [`06_tuplas.ipynb`](03_bucles/06_tuplas.ipynb) | [`06_tuplas_exercicis.py`](03_bucles/06_tuplas_exercicis.py) | [`06_tuplas_solucions.py`](03_bucles/06_tuplas_solucions.py) | Tuples, accés als elements, immutabilitat i mètodes disponibles. |
+Per als blocs nous es recomana **Python 3.10 o posterior**. Els scripts utilitzen la biblioteca estàndard i es poden executar amb Python, sense instal·lar paquets addicionals. Exemples des de l'arrel del repositori, amb `python` substituïble per `py` a Windows o `python3` a Linux/macOS.
 
-## Organització i noms dels fitxers
+```bash
+python 08_moduls/01_moduls.py
+python 09_excepcions/01_excepcions_solucions.py
+python 10_fitxers/02_csv.py
+python 11_classes/01_sensor.py
+python 12_poo_disseny/01_sistema_monitoratge.py
+python 13_proves_integracio/01_proves_integracio.py
+python 13_proves_integracio/01_proves_integracio_solucions.py
+```
 
-En general, els fitxers segueixen aquests patrons:
+Els exemples de persistència utilitzen carpetes temporals que s'eliminen en acabar. Els exercicis proporcionen enunciats i dades inicials perquè hi escriguis la resolució. Els mòduls auxiliars `08_moduls/conversions.py` i `08_moduls/sensors.py` permeten practicar importacions reals.
 
-- `NN_tema.py`: exemples i contingut principal del tema.
-- `NN_tema_exercicis.py`: enunciats per practicar sense solucions.
-- `NN_tema_solucions.py`: solucions dels exercicis.
+El bloc 13 reutilitza els components facilitats als blocs 10 i 12. L'adaptador d'importació ja està preparat per als noms numerats de les carpetes. Per comprovar el resultat de les proves, busca `OK` al final de l'informe.
 
-La convenció encara no és uniforme a tot el repositori. En alguns temes, els exercicis apareixen comentats al fitxer principal o s'agrupen en un únic fitxer. Fes servir l'índex de cada carpeta i aquesta guia com a orientació; els fitxers disponibles són la referència definitiva.
+Les ampliacions es poden explorar amb `python 14_sqlite/01_sqlite.py` i `python 15_poo_avancada/01_herencia.py`.
 
-## Àmbit de l'assignatura
+### Notebooks interactius (`.ipynb`)
 
-La ruta actual comença amb els conceptes bàsics de Python, continua amb condicionals i estructures de dades, i introdueix bucles, funcions, diccionaris i tuples. Aquests fonaments permeten avançar cap a la resolució algorítmica de problemes i l'aplicació de la programació a contextos d'enginyeria, electrònica, sistemes i telecomunicacions.
+Els fitxers `.ipynb` es poden obrir directament a **VS Code** (recomanat, amb l'extensió oficial de Jupyter) o bé executant Jupyter Notebook al terminal:
 
-El repositori és complementari a les explicacions i activitats de classe: no substitueix les indicacions del professorat sobre el calendari, els lliuraments o els continguts avaluables.
+```bash
+jupyter notebook
+```
+
+Jupyter i el kernel Python són eines per executar els notebooks. Obre el notebook des de la seva carpeta o des de l'arrel del repositori i selecciona **Reinicia el kernel i executa totes les cel·les**. Les cel·les segueixen una seqüència d'objectius, explicacions, exemples i pràctica. Els notebooks nous es distribueixen amb les sortides netes per facilitar l'experimentació.
+
+---
+
+## Metodologia de treball recomanada
+
+1. **Explorar**: Llegeix i executa el fitxer d'exemples (`.py` o `.ipynb`).
+2. **Experimentar**: Modifica valors i prediu el comportament abans d'executar.
+3. **Practicar**: Resol el fitxer `_exercicis.py` de manera autònoma.
+4. **Validar**: Compara el teu resultat amb `_solucions.py` i analitza possibles alternatives.
+
+## Projecte evolutiu de monitoratge de sensors
+
+El fil conductor simula un petit sistema amb sensors de temperatura, humitat i tensió. Funciona amb dades locals, sense maquinari ni serveis externs.
+
+1. **08** separa conversions i resum de lectures en mòduls.
+2. **09** valida les mesures i gestiona errors concrets.
+3. **10** guarda i recupera registres TXT, CSV i JSON.
+4. **11** agrupa nom, unitat, lectures i operacions en la classe `Sensor`.
+5. **12** coordina diversos sensors amb `SistemaMonitoratge` i distribueix responsabilitats.
+6. **13** verifica els components i el recorregut de dades entre sistema i fitxers.
+7. **14**, opcional, conserva l'històric en una base de dades SQLite.
+8. **15**, opcional, especialitza sensors i reutilitza comportament amb herència.
+
+Els subtemes inclouen totes les dades necessàries per practicar-los. Els exemples de classes recuperen un model breu i autònom de `Sensor`. El bloc 13 integra les implementacions de referència facilitades. En exportar el resum, l'adaptador d'exportació selecciona els sensors que ja disposen d'una lectura i conserva correctament els valors zero.
+
+Els rangs del sensor de temperatura simulat són de −40 a 85 °C. La humitat relativa admet de 0 a 100 %. La classe genèrica `Sensor` accepta nombres finits i cada especialització opcional pot restringir-ne el domini. Els registres compartits per CSV i JSON tenen les claus `sensor`, `valor` i `unitat`.
+
