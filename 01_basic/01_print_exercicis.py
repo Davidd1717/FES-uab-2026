@@ -5,13 +5,13 @@
 
 # Exercici 1
 # Imprimeix el teu nom i cognom a la consola
-
+print("David Martín Sanchez")
 
 # Exercici 2
 # Imprimeix les paraules "Python", "és", "divertit" separades per un guió (-)
 # Pista: utilitza el paràmetre 'sep' de print()
-
+print("python", "és", "divertit", sep="-")
 
 # Exercici 3
 # Imprimeix el resultat de la suma 15 + 27
-print(type("3.1416"))
+print(15+27)
