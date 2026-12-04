@@ -15,5 +15,5 @@ print(type(text))
 
 # Exercici 3
 # Imprimeix el tipus del resultat de la comparació 10 > 5
-comparació = "10 > 5"
+comparació = 10 > 5
 print(type(comparació))

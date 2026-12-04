@@ -37,7 +37,11 @@ print("Converteix el float 3.99 a un enter. Què passa?")
 
 ### Completa aquí
 
-print("--------------")
+int= 12345
+float 12345
+int= 3.99
+
+
 
 print("\nExercici 4: Variables")
 print("Crea variables per al teu nom, edat i alçada.")
