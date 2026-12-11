@@ -6,6 +6,8 @@
 # Exercici 1
 # Demana el nom d'un tècnic i el nom de la xarxa que està instal·lant.
 # Després, mostra un missatge amb aquesta informació.
+nom=(input("escriu el teu nom:"))
+print(f"el teu nom es {nom}")
 
 
 # Exercici 2
